@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha - Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Professional Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <span class="badge">CodeAlpha Internship Task 1</span>
+            <h1>Interactive Image Gallery</h1>
+            <p>Explore high-resolution visual showcases with smooth interactions.</p>
+        </header>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Photos</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="tech">Technology</button>
+        </div>
+
+        <!-- Image Gallery Grid -->
+        <div class="gallery-grid">
+            <div class="gallery-card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Yosemite Valley">
+                <div class="card-overlay">
+                    <span class="category-tag">Nature</span>
+                    <h3>Yosemite Valley</h3>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Modern Architecture">
+                <div class="card-overlay">
+                    <span class="category-tag">Architecture</span>
+                    <h3>Minimal Structure</h3>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="tech">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Circuit Board">
+                <div class="card-overlay">
+                    <span class="category-tag">Technology</span>
+                    <h3>Microchip Hardware</h3>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Foggy Forest">
+                <div class="card-overlay">
+                    <span class="category-tag">Nature</span>
+                    <h3>Misty Pine Forest</h3>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Glass Skyscraper">
+                <div class="card-overlay">
+                    <span class="category-tag">Architecture</span>
+                    <h3>Corporate Tower</h3>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="tech">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="Retro Tech Setup">
+                <div class="card-overlay">
+                    <span class="category-tag">Technology</span>
+                    <h3>Developer Desk</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn prev-btn" id="prevBtn"><i class="fas fa-arrow-left"></i></button>
+
+        <div class="lightbox-wrapper">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn"><i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
